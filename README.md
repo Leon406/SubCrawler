@@ -123,6 +123,7 @@ chmod +x localFilter && ./localFilter
 
 - https://bgp.he.net/
 - https://browserleaks.com/
+- https://chromewebstore.google.com/detail/vpn-leak-guard/dlpikagegmmcphbaalmcedldgpnononn
 - https://ip.voidsec.com/
 - https://ipinfo.io/
 - https://ipleak.com/
